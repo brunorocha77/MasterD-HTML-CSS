@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-giJF6kkoqNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1" crossorigin="anonymous">
-    <script src=""></script>
+    <script src="script.js"></script>
     <title>Avenged Sevenfold</title>
     <style>
         main div {
@@ -81,11 +81,11 @@
             <form action="email.php" method="get" autocomplete="on">
                 <div class="row">
                     <div class="col-sm-3"><label for="inome">Nome</label></div>
-                    <div class="col-sm-9"><input type="text" name="nome" id="inome" placeholder="Ex: John" minlength="3" maxlength="25" required></div>
+                    <div class="col-sm-9"><input type="text" name="nome" id="inome" placeholder="Ex: John" minlength="3" maxlength="14" required onchange="validarNome(this)"></div>
                 </div>
                 <div class="row">
                     <div class="col-sm-3"><label for="isobrenome">Sobremone</label></div>
-                    <div class="col-sm-9"><input type="text" name="sobrenome" id="isobrenome" placeholder="Ex: Doe" minlength="3" maxlength="25" required></div>
+                    <div class="col-sm-9"><input type="text" name="sobrenome" id="isobrenome" placeholder="Ex: Doe" minlength="3" maxlength="14" required onchange="validarSobrenome(this)"></div>
                 </div>
                 <div class="row">
                     <div class="col-sm-3"><label for="idatan">Data de Nascimento</label></div>
@@ -93,11 +93,11 @@
                 </div>
                 <div class="row">
                     <div class="col-sm-3"><label for="iemail">Email</label></div>
-                    <div class="col-sm-9"><input type="email" name="email" id="iemail" placeholder="Ex: johndoe@gmail.com" autocomplete="email" required></div>
+                    <div class="col-sm-9"><input type="email" name="email" id="iemail" placeholder="Ex: johndoe@gmail.com" autocomplete="email" required onchange="validarEmail(this)"></div>
                 </div>
                 <div class="row">
                     <div class="col-sm-3"><label for="itel">Número de Telefone</label></div>
-                    <div class="col-sm-9"><input type="tel" name="tel" id="itel" autocomplete="tel" pattern="^\(\d+{3}\)\d{3}-\d{3}\-d{3}$" required></div>
+                    <div class="col-sm-9"><input type="tel" name="tel" id="itel" autocomplete="tel" required onchange="validarTel(this)"></div>
                 </div>
                 <div class="row">
                     <div class="col-sm-3"><label for="imensagem">Deixe uma mensagem</label></div>
