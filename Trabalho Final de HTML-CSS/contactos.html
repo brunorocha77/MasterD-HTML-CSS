@@ -89,7 +89,7 @@
                 </div>
                 <div class="row">
                     <div class="col-sm-3"><label for="idatan">Data de Nascimento</label></div>
-                    <div class="col-sm-9"><input type="date" name="datan" id="idatan" required onblur="validarData(this)"></div>
+                    <div class="col-sm-9"><input type="date" name="datan" id="idatan" required onchange="validarData(this)"></div>
                 </div>
                 <div class="row">
                     <div class="col-sm-3"><label for="iemail">Email</label></div>
@@ -101,7 +101,7 @@
                 </div>
                 <div class="row">
                     <div class="col-sm-3"><label for="imensagem">Deixe uma mensagem</label></div>
-                    <div class="col-sm-9"><textarea name="mensagem" id="imensagem" placeholder="Escreva aqui..."></textarea></div>
+                    <div class="col-sm-9"><textarea name="mensagem" id="imensagem" placeholder="Escreva a sua mensagem..."></textarea></div>
                 </div>
                 <div id="btns" class="row">
                     <div class="col-sm-6"><input class="btn btn-primary" type="reset" value="Limpar"></div>
