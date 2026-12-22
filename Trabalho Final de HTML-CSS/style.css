@@ -89,8 +89,7 @@ main > h2 {
   font-weight: bold;
 }
 
-#datas p,
-a {
+#datas p, a {
   margin: 2px;
 }
 
@@ -151,14 +150,12 @@ footer > hr {
 }
 
 #redes {
-  width: 60vw;
-  margin: 30px auto;
-  padding: 0px;
-  display: flex;
+  width: 75vw;
+  margin: 80px auto;
 }
 
 #redes p {
-  padding-top: 30px;
+  font-size: 15px;
 }
 
 #redes img {
@@ -225,16 +222,6 @@ footer > hr {
   footer > hr {
     width: 75vw;
   }
-
-  
-
-  #redes p {
-    font-size: 14px;
-  }
-
-  #redes > .row > a {
-    margin: 0px;
-  }
 }
 
 @media screen and (min-width: 600px) and (max-width: 768px) {
@@ -295,13 +282,6 @@ footer > hr {
   footer > hr {
     width: 75vw;
   }
-
-  #redes {
-    width: 100vw;
-    margin: 30px auto;
-    padding: 0px;
-    
-  }
 }
 
 @media screen and (min-width: 768px) and (max-width: 1024px) {
@@ -360,11 +340,6 @@ footer > hr {
   footer > hr {
     width: 75vw;
   }
-
-  #redes {
-    width: 80vw;
-  }
-
 }
 
 @media screen and (min-width: 1024px) and (max-width: 1200px) {
@@ -429,15 +404,5 @@ footer > hr {
 
   footer > hr {
     width: 75vw;
-  }
-
-  #redes {
-    display: flex;
-    width: 70vw;
-  }
-
-  #redes > .row {
-    flex: auto;
-    flex-direction: row;
   }
 }
