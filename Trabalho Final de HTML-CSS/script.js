@@ -61,9 +61,14 @@ function validarTel(id) {
 }
 
 function resp(campo, cor) {
+    let sub = 'ienviar'
     if (cor == 'red') {
         document.getElementById(campo).style.border = '2px solid red'
+        document.getElementById(sub).style.background = 'gray'
+        document.getElementById(sub).disabled = true
     } else if (cor == 'green') {
         document.getElementById(campo).style.border = '2px solid green'
+        document.getElementById(sub).style.background = '#B20000'
+        document.getElementById(sub).disabled = false
     }
 }
