@@ -90,7 +90,7 @@ main > h2 {
 }
 
 #datas p, a {
-  margin: 2px;
+  margin: 2px 0px;
 }
 
 #datas a {
@@ -202,11 +202,15 @@ footer > hr {
   }
 
   #datas p, a {
-    font-size: 14px;
+    font-size: 12px;
   }
 
   #datas a {
-    width: 15vw;
+    width: 18vw;
+  }
+
+  #todas a {
+    width: 25vw;
   }
 
   footer > h1 {
