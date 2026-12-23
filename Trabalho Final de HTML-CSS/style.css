@@ -162,7 +162,33 @@ footer > hr {
   margin-bottom: 10px;
 }
 
+#capas img {
+  height: 350px;
+  width: 350px;
+  background-color: black;
+  border-radius: 10px;
+}
 
+#capas h3 {
+  margin-top: 12px;
+  font-size: 18px;
+}
+
+#capas p {
+  color: gray;
+}
+
+#biografia p {
+  font-size: 20px;
+  text-align: justify;
+}
+
+#biografia img {
+  height: 200px;
+  width: 300px;
+  background-color: black;
+  border-radius: 10px;
+}
 
 @media screen and (max-width: 600px) {
   .navbar {
@@ -202,7 +228,8 @@ footer > hr {
   }
 
   #datas p, a {
-    font-size: 12px;
+    font-size: 11px;
+    padding-bottom: 2px;
   }
 
   #datas a {
@@ -225,6 +252,24 @@ footer > hr {
 
   footer > hr {
     width: 75vw;
+  }
+
+  #capas img {
+    height: 230px;
+    width: 230px;
+  }
+
+  #capas .col-12 {
+    padding-top: 30px;
+  }
+
+  #biografia p {
+    font-size: 12px;
+  }
+
+  #biografia img {
+    height: 100px;
+    width: 150px;
   }
 }
 
@@ -286,6 +331,24 @@ footer > hr {
   footer > hr {
     width: 75vw;
   }
+
+  #capas img {
+    height: 230px;
+    width: 230px;
+  }
+
+  #capas .col-12 {
+    padding-top: 30px;
+  }
+
+  #biografia p {
+    font-size: 18px;
+  }
+
+  #biografia img {
+    height: 150px;
+    width: 200px;
+  }
 }
 
 @media screen and (min-width: 768px) and (max-width: 1024px) {
@@ -343,6 +406,19 @@ footer > hr {
 
   footer > hr {
     width: 75vw;
+  }
+
+  #capas img {
+    height: 230px;
+    width: 230px;
+  }
+
+  #capas .row {
+    padding-top: 30px;
+  }
+
+  #biografia p {
+    font-size: 18px;
   }
 }
 
@@ -408,5 +484,10 @@ footer > hr {
 
   footer > hr {
     width: 75vw;
+  }
+
+  #capas img {
+    height: 300px;
+    width: 300px;
   }
 }
